@@ -1,0 +1,16 @@
+{
+  "id": "/ti-30xs-emulator/",
+  "name": "TI-30XS Emulator",
+  "short_name": "TI-30XS",
+  "description": "On-screen TI-30XS MultiView style calculator for classroom demonstration.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#dfe5e9",
+  "theme_color": "#dfe5e9",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
