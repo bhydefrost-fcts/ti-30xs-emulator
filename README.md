@@ -36,6 +36,8 @@ In the repository click **Add file > Upload files**, drag in the changed files a
 
 - **Class view** (wide screens): a large copy of the calculator screen and a list of the keys you
   press. Use the buttons to hide it, swap sides, clear the list or go full screen.
+- **Yellow calculator / White calculator** switches between the yellow school edition and the
+  standard white one. Each device remembers your choice.
 - The calculator remembers its mode, history, variables and lists. To start fresh press
   **on** and **clear** together, or **2nd [reset] 2**.
 - Arrow keys and **delete** repeat when held.
